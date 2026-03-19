@@ -1,0 +1,21 @@
+@import './base.css';
+@import "tailwindcss";
+@plugin "daisyui";  
+
+@font-face {
+    font-family: "font-1";
+    src: url("/font/GreatVibes-Regular.ttf");
+}
+
+*{
+    user-select: none;
+}
+
+
+body{
+    background-color: aliceblue;
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
